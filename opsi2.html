@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Milestone Tumbuh Kembang Anak — Roadmap 0–12 Bulan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --cream: #FAF7F2;
+    --sand: #EDE8DF;
+    --terracotta: #C8604A;
+    --terracotta-light: #F5E6DC;
+    --terracotta-dark: #A84D3A;
+    --charcoal: #2C2C2C;
+    --charcoal-light: #5A5A5A;
+    --sage: #7D9B76;
+    --sage-light: #EDF2EC;
+    --peach: #F5E6DC;
+    --gold: #B8973A;
+    --gold-light: #FBF5E6;
+    --white: #FDFCFA;
+    --font-head: 'Fraunces', Georgia, serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--cream);
+    color: var(--charcoal);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  @media (min-width: 768px) {
+    .container { max-width: 760px; padding: 0 48px; }
+  }
+
+  /* ── TOPBAR ── */
+  .topbar {
+    background: var(--terracotta);
+    color: var(--white);
+    text-align: center;
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    padding: 64px 0 72px;
+    background: var(--cream);
+  }
+
+  .hero-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+  }
+
+  @media (min-width: 768px) {
+    .hero-inner {
+      flex-direction: row;
+      align-items: flex-start;
+      gap: 48px;
+    }
+    .hero-text { flex: 6; }
+    .hero-img-wrap { flex: 4; }
+  }
+
+  .hero-label {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--sage);
+    margin-bottom: 14px;
+  }
+
+  .hero h1 {
+    font-family: var(--font-head);
+    font-size: clamp(28px, 5vw, 46px);
+    font-weight: 700;
+    line-height: 1.18;
+    letter-spacing: -0.02em;
+    color: var(--charcoal);
+    margin-bottom: 20px;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--terracotta);
+  }
+
+  .hero-sub {
+    font-size: 17px;
+    color: var(--charcoal-light);
+    line-height: 1.65;
+    margin-bottom: 32px;
+    max-width: 520px;
+  }
+
+  .hero-img-wrap {
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 12px 48px rgba(44,44,44,0.12);
+  }
+
+  .hero-img-wrap img {
+    width: 100%;
+    aspect-ratio: 4/5;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* ── BUTTONS ── */
+  .btn-primary {
+    display: inline-block;
+    background: var(--terracotta);
+    color: var(--white);
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 18px 36px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(200, 96, 74, 0.35);
+    animation: ctaPulse 2.8s ease-in-out infinite;
+    transition: transform 0.2s ease;
+    letter-spacing: 0.01em;
+  }
+
+  .btn-primary:hover {
+    animation-play-state: paused;
+    transform: translateY(-2px);
+    background: var(--terracotta-dark);
+  }
+
+  @media (min-width: 768px) {
+    .btn-primary { width: auto; }
+  }
+
+  .btn-note {
+    display: block;
+    font-size: 12px;
+    color: var(--charcoal-light);
+    margin-top: 10px;
+    text-align: center;
+  }
+
+  /* ── PROBLEM SECTION ── */
+  .section-problem {
+    background: var(--charcoal);
+    padding: 72px 0;
+    color: var(--white);
+  }
+
+  .section-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--sage);
+    display: block;
+    margin-bottom: 14px;
+  }
+
+  .section-problem .section-label { color: var(--sage); }
+
+  .section-problem h2 {
+    font-family: var(--font-head);
+    font-size: clamp(24px, 4vw, 36px);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: var(--white);
+    margin-bottom: 32px;
+  }
+
+  .problem-grid {
+    display: grid;
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+
+  @media (min-width: 600px) {
+    .problem-grid { grid-template-columns: 1fr 1fr; }
+  }
+
+  .problem-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 16px;
+    padding: 20px;
+    font-size: 15px;
+    line-height: 1.6;
+    color: rgba(255,255,255,0.82);
+  }
+
+  .problem-card .emoji {
+    font-size: 22px;
+    margin-bottom: 10px;
+    display: block;
+  }
+
+  .problem-img {
+    width: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-top: 40px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+  }
+
+  .problem-img img {
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    display: block;
+  }
+
+  @media (min-width: 768px) {
+    .problem-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .problem-img { margin-top: 0; }
+    .problem-img img { aspect-ratio: 4/5; }
+  }
+
+  /* ── SHIFT SECTION ── */
+  .section-shift {
+    padding: 80px 0;
+    background: var(--cream);
+  }
+
+  .section-shift h2 {
+    font-family: var(--font-head);
+    font-size: clamp(24px, 4vw, 36px);
+    font-weight: 700;
+    line-height: 1.22;
+    letter-spacing: -0.02em;
+    color: var(--charcoal);
+    margin-bottom: 20px;
+  }
+
+  .shift-body {
+    font-size: 17px;
+    color: var(--charcoal-light);
+    margin-bottom: 32px;
+    line-height: 1.7;
+  }
+
+  .mechanism-box {
+    background: var(--gold-light);
+    border-left: 4px solid var(--gold);
+    border-radius: 0 16px 16px 0;
+    padding: 24px 28px;
+    margin-bottom: 32px;
+  }
+
+  .mechanism-box .mech-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 8px;
+  }
+
+  .mechanism-box p {
+    font-family: var(--font-head);
+    font-size: 20px;
+    font-style: italic;
+    color: var(--charcoal);
+    line-height: 1.4;
+  }
+
+  .step-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .step-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    font-size: 16px;
+    color: var(--charcoal);
+    opacity: 0;
+    transform: translateX(-12px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+  }
+
+  .step-list li.visible {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  .step-num {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    background: var(--terracotta);
+    color: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 2px;
+  }
+
+  /* ── WHAT YOU GET ── */
+  .section-get {
+    background: var(--sand);
+    padding: 80px 0;
+  }
+
+  .section-get h2 {
+    font-family: var(--font-head);
+    font-size: clamp(24px, 4vw, 36px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    color: var(--charcoal);
+    margin-bottom: 8px;
+  }
+
+  .section-get .sub {
+    font-size: 16px;
+    color: var(--charcoal-light);
+    margin-bottom: 36px;
+  }
+
+  .benefit-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 40px;
+  }
+
+  .benefit-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 16px;
+    background: var(--white);
+    border-radius: 12px;
+    padding: 16px 18px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.45s ease, transform 0.45s ease, box-shadow 0.25s ease;
+  }
+
+  .benefit-list li.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .benefit-list li:hover {
+    box-shadow: 0 6px 24px rgba(0,0,0,0.09);
+    transform: translateY(-2px);
+  }
+
+  .check {
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    background: var(--sage-light);
+    color: var(--sage);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    margin-top: 1px;
+  }
+
+  .mockup-wrap {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 12px 48px rgba(44,44,44,0.14);
+    margin-bottom: 32px;
+  }
+
+  .mockup-wrap img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+  }
+
+  /* ── BONUS ── */
+  .bonus-section {
+    margin-top: 40px;
+    background: var(--peach);
+    border-radius: 20px;
+    padding: 28px 24px;
+  }
+
+  .bonus-title {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--terracotta);
+    margin-bottom: 14px;
+  }
+
+  .bonus-items {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .bonus-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--charcoal);
+  }
+
+  .bonus-icon {
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+
+  /* ── HOW IT WORKS ── */
+  .section-how {
+    padding: 80px 0;
+    background: var(--cream);
+  }
+
+  .section-how h2 {
+    font-family: var(--font-head);
+    font-size: clamp(24px, 4vw, 36px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    margin-bottom: 8px;
+    color: var(--charcoal);
+  }
+
+  .how-sub {
+    font-size: 16px;
+    color: var(--charcoal-light);
+    margin-bottom: 40px;
+  }
+
+  .how-steps {
+    display: grid;
+    gap: 20px;
+  }
+
+  @media (min-width: 600px) {
+    .how-steps { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  .how-card {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 24px 20px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .how-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 28px rgba(0,0,0,0.1);
+  }
+
+  .how-step-num {
+    font-family: var(--font-head);
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--terracotta);
+    opacity: 0.25;
+    line-height: 1;
+    margin-bottom: 12px;
+  }
+
+  .how-card h3 {
+    font-family: var(--font-head);
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--charcoal);
+    margin-bottom: 8px;
+  }
+
+  .how-card p {
+    font-size: 14px;
+    color: var(--charcoal-light);
+    line-height: 1.65;
+  }
+
+  .stim-img {
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 48px;
+    box-shadow: 0 8px 40px rgba(44,44,44,0.1);
+  }
+
+  .stim-img img {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* ── SOCIAL PROOF ── */
+  .section-proof {
+    background: var(--peach);
+    padding: 80px 0;
+  }
+
+  .section-proof h2 {
+    font-family: var(--font-head);
+    font-size: clamp(22px, 3.5vw, 32px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+    color: var(--charcoal);
+    margin-bottom: 36px;
+  }
+
+  .proof-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .proof-card {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .proof-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 28px rgba(0,0,0,0.09);
+  }
+
+  .proof-quote {
+    font-family: var(--font-head);
+    font-style: italic;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--charcoal);
+    margin-bottom: 16px;
+  }
+
+  .proof-name {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--terracotta);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  .proof-loc {
+    font-size: 12px;
+    color: var(--charcoal-light);
+    margin-top: 2px;
+  }
+
+  .stars {
+    color: var(--gold);
+    font-size: 14px;
+    margin-bottom: 12px;
+    letter-spacing: 2px;
+  }
+
+  /* ── PRICING ── */
+  .section-price {
+    padding: 80px 0;
+    background: var(--cream);
+    text-align: center;
+  }
+
+  .section-price h2 {
+    font-family: var(--font-head);
+    font-size: clamp(24px, 4vw, 36px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    color: var(--charcoal);
+    margin-bottom: 8px;
+  }
+
+  .section-price .sub {
+    font-size: 16px;
+    color: var(--charcoal-light);
+    margin-bottom: 40px;
+  }
+
+  .price-card {
+    background: var(--white);
+    border-radius: 24px;
+    padding: 40px 32px;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.08);
+    max-width: 480px;
+    margin: 0 auto 32px;
+    text-align: center;
+  }
+
+  .price-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--charcoal-light);
+    margin-bottom: 8px;
+    text-decoration: line-through;
+  }
+
+  .price-amount {
+    font-family: var(--font-head);
+    font-size: clamp(48px, 8vw, 72px);
+    font-weight: 700;
+    color: var(--terracotta);
+    line-height: 1;
+    margin-bottom: 4px;
+    opacity: 0;
+    transform: scale(0.92);
+  }
+
+  .price-amount.visible {
+    animation: priceReveal 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  }
+
+  .price-currency {
+    font-size: 28px;
+    vertical-align: super;
+    font-weight: 700;
+  }
+
+  .price-note {
+    font-size: 14px;
+    color: var(--charcoal-light);
+    margin-bottom: 28px;
+  }
+
+  .price-checklist {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 32px;
+    text-align: left;
+  }
+
+  .price-checklist li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--charcoal);
+  }
+
+  .price-checklist .dot {
+    width: 18px;
+    height: 18px;
+    background: var(--sage-light);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    color: var(--sage);
+    flex-shrink: 0;
+  }
+
+  /* ── CTA FINAL ── */
+  .section-cta-final {
+    background: var(--charcoal);
+    padding: 80px 0;
+    text-align: center;
+  }
+
+  .section-cta-final h2 {
+    font-family: var(--font-head);
+    font-size: clamp(24px, 4vw, 38px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    color: var(--white);
+    margin-bottom: 16px;
+  }
+
+  .section-cta-final p {
+    font-size: 16px;
+    color: rgba(255,255,255,0.65);
+    margin-bottom: 36px;
+    max-width: 440px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .cta-img {
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto 40px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 16px 56px rgba(0,0,0,0.35);
+  }
+
+  .cta-img img {
+    width: 100%;
+    aspect-ratio: 4/5;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* ── FOOTER ── */
+  .footer {
+    padding: 32px 0;
+    text-align: center;
+    font-size: 12px;
+    color: var(--charcoal-light);
+    border-top: 1px solid var(--sand);
+  }
+
+  /* ── STICKY CTA MOBILE ── */
+  .sticky-cta {
+    display: none;
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    background: var(--cream);
+    border-top: 1px solid var(--sand);
+    padding: 12px 20px 16px;
+    z-index: 100;
+    box-shadow: 0 -4px 16px rgba(0,0,0,0.08);
+  }
+
+  @media (max-width: 768px) {
+    .sticky-cta.show { display: block; }
+  }
+
+  /* ── REVEAL ANIMATIONS ── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ── KEYFRAMES ── */
+  @keyframes ctaPulse {
+    0%   { box-shadow: 0 4px 20px rgba(200, 96, 74, 0.35); }
+    50%  { box-shadow: 0 4px 32px rgba(200, 96, 74, 0.55); }
+    100% { box-shadow: 0 4px 20px rgba(200, 96, 74, 0.35); }
+  }
+
+  @keyframes priceReveal {
+    0%   { opacity: 0; transform: scale(0.92); }
+    60%  { transform: scale(1.04); }
+    100% { opacity: 1; transform: scale(1); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+
+  /* divider */
+  .divider {
+    height: 1px;
+    background: var(--sand);
+    margin: 0;
+  }
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  📦 Akses langsung setelah pembayaran — bisa dibuka di HP, tablet, atau laptop
+</div>
+
+<!-- ══ HERO ══ -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-text reveal">
+        <span class="hero-label">Panduan Orang Tua Baru · 0–12 Bulan</span>
+        <h1>Akhirnya Tahu Bayi Kamu Lagi di Tahap Mana — <em>Tanpa Harus Googling 10 Artikel yang Saling Nyalahin</em></h1>
+        <p class="hero-sub">Cukup buka usia bayi kamu sekarang, dan kamu langsung punya roadmap milestone, stimulasi, sampai checklist pemantauan — semua dalam satu panduan yang bisa langsung dipakai hari ini.</p>
+        <a href="#pricing" class="btn-primary">✅ Ya, Saya Mau Punya Panduannya Sekarang</a>
+        <span class="btn-note">Akses instan · Rp127.000 · Tidak ada biaya bulanan</span>
+      </div>
+      <div class="hero-img-wrap reveal">
+        <img
+          src="https://drive.google.com/thumbnail?id=1_vBTEChXsNOS1beK4hfkkrkNv_PFWkxK&sz=w1200"
+          alt="Ibu dan bayi bermain tummy time dengan tenang"
+          loading="eager"
+          fetchpriority="high"
+        >
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══ PROBLEM ══ -->
+<section class="section-problem">
+  <div class="container">
+    <div class="problem-inner">
+      <div class="reveal">
+        <span class="section-label">Apakah kamu pernah ngerasa ini?</span>
+        <h2>Udah Googling Berjam-jam, Tapi Malah Makin Bingung</h2>
+        <div class="problem-grid">
+          <div class="problem-card">
+            <span class="emoji">😰</span>
+            Bayi tetangga udah bisa tengkurap, bayi kamu belum. Langsung deg-degan.
+          </div>
+          <div class="problem-card">
+            <span class="emoji">📱</span>
+            Buka Google, baca 5 artikel, tiap artikel kasih jawaban yang beda-beda.
+          </div>
+          <div class="problem-card">
+            <span class="emoji">💬</span>
+            Grup parenting kasih info panjang, tapi saling bertentangan satu sama lain.
+          </div>
+          <div class="problem-card">
+            <span class="emoji">😓</span>
+            Akhirnya cuma bisa nebak-nebak — ini normal atau nggak ya? Dan kamu bahkan belum tidur cukup.
+          </div>
+        </div>
+      </div>
+      <div class="problem-img reveal">
+        <img
+          src="https://drive.google.com/thumbnail?id=1KsLehXEqkmO27_s3_0G-R0g2pOZih5fu&sz=w1200"
+          alt="Orang tua kelelahan scrolling HP tengah malam"
+          loading="lazy"
+        >
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SHIFT ══ -->
+<section class="section-shift">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Masalah sebenarnya</span>
+      <h2>Masalahnya Bukan Kamu Kurang Usaha.<br>Masalahnya Kamu Nggak Punya <em style="font-family:var(--font-head);font-style:italic;color:var(--terracotta)">Peta.</em></h2>
+      <p class="shift-body">Bayangin kalau setiap bulan kamu tinggal buka satu halaman, langsung ketemu apa yang perlu diamati, apa yang bisa distimulasi, dan kapan perlu tenang vs kapan perlu konsultasi.</p>
+    </div>
+
+    <div class="mechanism-box reveal">
+      <div class="mech-label">✦ Unique Mechanism</div>
+      <p>Itulah yang disebut Peta Bulanan Tumbuh Kembang Bayi — dan itulah isi dari panduan ini.</p>
+    </div>
+
+    <ul class="step-list">
+      <li>
+        <span class="step-num">1</span>
+        <span><strong>Buka usia bayi kamu sekarang</strong> — milestone apa yang perlu diamati bulan ini langsung ada</span>
+      </li>
+      <li>
+        <span class="step-num">2</span>
+        <span><strong>Pilih stimulasi sederhana</strong> — bisa dilakukan di rumah, tanpa alat mahal, tanpa jadwal rumit</span>
+      </li>
+      <li>
+        <span class="step-num">3</span>
+        <span><strong>Isi checklist observasi</strong> — pantau apa yang berkembang dan apa yang perlu diperhatikan lebih</span>
+      </li>
+      <li>
+        <span class="step-num">4</span>
+        <span><strong>Tahu kapan harus tenang, kapan konsultasi</strong> — red flag awareness tanpa bikin makin takut</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══ WHAT YOU GET ══ -->
+<section class="section-get">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Yang kamu dapatkan</span>
+      <h2>Semua yang Kamu Butuhkan Ada di Sini</h2>
+      <p class="sub">Satu panduan. Langsung bisa dipakai hari ini.</p>
+    </div>
+
+    <div class="mockup-wrap reveal">
+      <img
+        src="https://drive.google.com/thumbnail?id=1tz2FPnWKQTyrVqZPEudicKVnm83_BfA6&sz=w1200"
+        alt="Mockup ebook Milestone Tumbuh Kembang Anak"
+        loading="lazy"
+      >
+    </div>
+
+    <ul class="benefit-list">
+      <li>
+        <span class="check">✓</span>
+        <span><strong>Roadmap tumbuh kembang bayi 0–12 bulan</strong> — dibahas bulan per bulan, tinggal buka langsung usia bayi kamu</span>
+      </li>
+      <li>
+        <span class="check">✓</span>
+        <span><strong>Checklist milestone</strong> yang bisa langsung kamu pakai hari ini</span>
+      </li>
+      <li>
+        <span class="check">✓</span>
+        <span><strong>Aktivitas stimulasi sederhana</strong> — tanpa perlu alat mahal, tanpa jadwal rumit, bisa dilakukan di rumah</span>
+      </li>
+      <li>
+        <span class="check">✓</span>
+        <span><strong>Panduan tummy time, sensory play, feeding, dan bonding</strong> — dijelasin dengan bahasa yang manusia banget</span>
+      </li>
+      <li>
+        <span class="check">✓</span>
+        <span><strong>Red flag awareness</strong> — tanda-tanda yang perlu diperhatikan, tanpa bikin kamu makin takut</span>
+      </li>
+      <li>
+        <span class="check">✓</span>
+        <span><strong>Tracker perkembangan mingguan</strong> — pantau progres bayi secara sederhana</span>
+      </li>
+      <li>
+        <span class="check">✓</span>
+        <span><strong>Daftar pertanyaan siap pakai</strong> buat kunjungan dokter berikutnya</span>
+      </li>
+    </ul>
+
+    <div class="bonus-section reveal">
+      <div class="bonus-title">🎁 Bonus yang ikut masuk</div>
+      <div class="bonus-items">
+        <div class="bonus-item">
+          <span class="bonus-icon">📎</span>
+          <span>Workbook & Tracker Perkembangan Bayi</span>
+        </div>
+        <div class="bonus-item">
+          <span class="bonus-icon">📎</span>
+          <span>Quick Start Kit — langsung tahu mulai dari mana</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ HOW IT WORKS ══ -->
+<section class="section-how">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Cara pakainya</span>
+      <h2>Mulainya Gampang Banget — Cukup 3 Langkah</h2>
+      <p class="how-sub">Dalam 30 menit pertama, kamu udah punya gambaran jelas tentang bayi kamu bulan ini.</p>
+    </div>
+
+    <div class="how-steps">
+      <div class="how-card reveal">
+        <div class="how-step-num">01</div>
+        <h3>Buka Usia Bayi Kamu</h3>
+        <p>Nggak perlu baca dari awal. Langsung loncat ke bab sesuai usia bayi sekarang.</p>
+      </div>
+      <div class="how-card reveal">
+        <div class="how-step-num">02</div>
+        <h3>Baca & Pilih 1 Stimulasi</h3>
+        <p>Tiap bab singkat, padat, dan langsung bisa dipraktekin hari itu juga.</p>
+      </div>
+      <div class="how-card reveal">
+        <div class="how-step-num">03</div>
+        <h3>Isi Checklist & Pantau</h3>
+        <p>Kamu tahu persis apa yang berkembang dan apa yang perlu diamati lebih lanjut.</p>
+      </div>
+    </div>
+
+    <div class="stim-img reveal">
+      <img
+        src="https://drive.google.com/thumbnail?id=1CXN2CZ5C0sutfBlZWKcl9dkbVajZvbe4&sz=w1200"
+        alt="Ayah dan bayi melakukan stimulasi sederhana di rumah"
+        loading="lazy"
+      >
+    </div>
+  </div>
+</section>
+
+<!-- ══ SOCIAL PROOF ══ -->
+<section class="section-proof">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Yang mereka rasakan</span>
+      <h2>Inilah yang Terjadi Setelah Orang Tua Pakai Panduan Ini</h2>
+    </div>
+    <div class="proof-cards">
+      <div class="proof-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="proof-quote">"Aku udah download 3 ebook parenting sebelumnya — tapi nggak ada yang bisa langsung dipakai. Setelah pakai panduan ini, untuk pertama kalinya aku ngerasa 'oh, ini yang harus aku lakukan bulan ini.' Bukan lagi nebak-nebak."</p>
+        <div class="proof-name">Rini S.</div>
+        <div class="proof-loc">Ibu baru · Surabaya</div>
+      </div>
+      <div class="proof-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="proof-quote">"Aku yang jarang baca buku bisa baca panduan ini sambil nemenin bayi tidur. Ringan, tapi isinya nggak main-main. Langsung ngerti harus ngapain."</p>
+        <div class="proof-name">Dimas P.</div>
+        <div class="proof-loc">Ayah baru · Jakarta</div>
+      </div>
+      <div class="proof-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="proof-quote">"Aku tipe yang gampang overthinking soal milestone. Checklist di panduan ini yang akhirnya bikin aku bisa tidur lebih tenang — tahu mana yang perlu diperhatikan, mana yang masih wajar."</p>
+        <div class="proof-name">Sekar A.</div>
+        <div class="proof-loc">Ibu bayi 4 bulan · Yogyakarta</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PRICING ══ -->
+<section class="section-price" id="pricing">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label" style="display:block;text-align:center;margin-bottom:14px;">Harga</span>
+      <h2>Semua Ini — Harga Segelas Kopi Premium</h2>
+      <p class="sub">Tapi manfaatnya bisa kamu pakai 12 bulan penuh menemani tahun pertama bayi kamu.</p>
+    </div>
+
+    <div class="price-card reveal">
+      <p class="price-label">Nilai: Rp 350.000</p>
+      <div class="price-amount" id="priceNum">
+        <span class="price-currency">Rp</span>127.000
+      </div>
+      <p class="price-note">Bayar sekali · Akses selamanya</p>
+
+      <ul class="price-checklist">
+        <li><span class="dot">✓</span> eBook Milestone Tumbuh Kembang Anak</li>
+        <li><span class="dot">✓</span> Workbook & Tracker Perkembangan Bayi</li>
+        <li><span class="dot">✓</span> Quick Start Kit</li>
+        <li><span class="dot">✓</span> Akses langsung setelah pembayaran</li>
+        <li><span class="dot">✓</span> Bisa dibuka di HP, tablet, dan laptop</li>
+        <li><span class="dot">✓</span> Tidak ada biaya bulanan</li>
+      </ul>
+
+      <a href="#" class="btn-primary">✅ Saya Mau Punya Panduannya — Rp127.000</a>
+      <span class="btn-note">Pembayaran aman · Akses instan</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA FINAL ══ -->
+<section class="section-cta-final">
+  <div class="container">
+    <div class="cta-img reveal">
+      <img
+        src="https://drive.google.com/thumbnail?id=1Zi6Yhq7gjd72NjSZrrSb2bU09i0D-pcN&sz=w1200"
+        alt="Orang tua bahagia bersama bayi"
+        loading="lazy"
+      >
+    </div>
+    <div class="reveal">
+      <h2>Tahun Pertama Bayi Nggak Bakal Diulang Dua Kali.</h2>
+      <p>Kalau kamu bisa jalani dengan lebih tenang dan terarah — kenapa nggak mulai hari ini?</p>
+      <a href="#pricing" class="btn-primary">✅ Ya, Saya Mau Mulai Sekarang</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <p>© 2025 Milestone Tumbuh Kembang Anak. Panduan ini bukan pengganti konsultasi dokter atau tenaga profesional kesehatan.</p>
+  </div>
+</footer>
+
+<!-- STICKY CTA MOBILE -->
+<div class="sticky-cta" id="stickyCta">
+  <a href="#pricing" class="btn-primary" style="font-size:14px;padding:14px 24px;">✅ Dapatkan Sekarang — Rp127.000</a>
+</div>
+
+<script>
+  const revealEls = document.querySelectorAll('.reveal, .benefit-list li, .step-list li');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        const el = entry.target;
+        const delay = el.dataset.delay || 0;
+        setTimeout(() => {
+          el.classList.add('visible');
+        }, delay);
+        observer.unobserve(el);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.benefit-list li').forEach((el, i) => {
+    el.dataset.delay = i * 80;
+  });
+
+  document.querySelectorAll('.step-list li').forEach((el, i) => {
+    el.dataset.delay = i * 100;
+  });
+
+  revealEls.forEach(el => observer.observe(el));
+
+  const priceEl = document.getElementById('priceNum');
+  if (priceEl) {
+    const priceObs = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          priceEl.classList.add('visible');
+          priceObs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.5 });
+    priceObs.observe(priceEl);
+  }
+
+  const stickyCta = document.getElementById('stickyCta');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 600) {
+      stickyCta.classList.add('show');
+    } else {
+      stickyCta.classList.remove('show');
+    }
+  });
+</script>
+
+</body>
+</html>
